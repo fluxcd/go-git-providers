@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	gogitlab "gitlab.com/gitlab-org/api/client-go/v2"
+	gogitlab "gitlab.com/gitlab-org/api/client-go/v3"
 
 	"github.com/fluxcd/go-git-providers/gitlab"
 	"github.com/fluxcd/go-git-providers/gitprovider"

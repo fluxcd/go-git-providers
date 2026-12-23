@@ -20,7 +20,7 @@ import (
 	"golang.org/x/oauth2"
 
 	"github.com/fluxcd/go-git-providers/gitprovider"
-	gogitlab "gitlab.com/gitlab-org/api/client-go/v2"
+	gogitlab "gitlab.com/gitlab-org/api/client-go/v3"
 )
 
 const (
